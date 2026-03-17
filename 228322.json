@@ -1,0 +1,70 @@
+{
+  "brackets": [
+    {
+      "br": "3.7",
+      "tanks": [
+        {"name": "Pz.IV F2", "meta": "red"},
+        {"name": "M4A1 Sherman", "meta": "green"},
+        {"name": "T-34 (1941)", "meta": "yellow"}
+      ],
+      "planes": [
+        {"name": "Bf 109 F-4", "meta": "red"},
+        {"name": "IL-2", "meta": "green"},
+        {"name": "P-47D", "meta": "yellow"}
+      ],
+      "spaa": [
+        {"name": "Wirbelwind", "meta": "red"},
+        {"name": "M16 MGMC", "meta": "green"},
+        {"name": "ZSU-37", "meta": "yellow"}
+      ],
+      "helis": [
+        {"name": "Нет данных", "meta": "white"}
+      ]
+    },
+    {
+      "br": "5.7",
+      "tanks": [
+        {"name": "Tiger H1", "meta": "green"},
+        {"name": "Panther D", "meta": "yellow"},
+        {"name": "IS-2", "meta": "red"},
+        {"name": "M18 Hellcat", "meta": "red"}
+      ],
+      "planes": [
+        {"name": "Fw 190 D-9", "meta": "red"},
+        {"name": "Yak-9UT", "meta": "green"},
+        {"name": "Spitfire LF Mk IX", "meta": "yellow"}
+      ],
+      "spaa": [
+        {"name": "Ostwind II", "meta": "red"},
+        {"name": "M19 MGMC", "meta": "green"},
+        {"name": "ZSU-57-2", "meta": "red"}
+      ],
+      "helis": [
+        {"name": "Нет данных", "meta": "white"}
+      ]
+    },
+    {
+      "br": "9.7",
+      "tanks": [
+        {"name": "T-72AV (TURMS-T)", "meta": "red"},
+        {"name": "Leopard 2K", "meta": "green"},
+        {"name": "M1 Abrams", "meta": "yellow"}
+      ],
+      "planes": [
+        {"name": "Su-25K", "meta": "red"},
+        {"name": "A-10A", "meta": "green"},
+        {"name": "MiG-21S (R-13-300)", "meta": "yellow"}
+      ],
+      "spaa": [
+        {"name": "2S6 Tunguska", "meta": "red"},
+        {"name": "M163 VADS", "meta": "green"},
+        {"name": "Gepard", "meta": "yellow"}
+      ],
+      "helis": [
+        {"name": "Ka-50", "meta": "red"},
+        {"name": "Mi-24P", "meta": "green"},
+        {"name": "AH-1Z Viper", "meta": "yellow"}
+      ]
+    }
+  ]
+}
